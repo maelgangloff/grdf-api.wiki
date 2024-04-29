@@ -28,6 +28,8 @@ Il existe plusieurs fréquences de relève pour les compteurs :
 Le Profil Type (est attribué par le Distributeur) caractérise la répartition de la [CAR](#consommation-annuelle-de-référence-car) d’un PCE tout au long de l’année.
 Il est notamment utilisé entre deux relevés pour estimer les quantités journalières d'un PCE.
 Ce dernier est déterminé automatiquement par le système d’informations de GRDF à partir de la CAR saisie par le fournisseur (puis chaque année à partir de la CAR recalculée par GRDF).
+La part hiver correspond à la consommation du 1er novembre au 31 mars dans la consommation annuelle.
+
 Dix profils types permettent de définir les usages de consommations du gaz naturel :
 - **P000** : Client PCE forfait cuisine
 - **P011** : Client Gazpar 1M ou 6M avec une CAR inférieure à 6000 kWh/an
@@ -50,13 +52,15 @@ Il est mis à jour de manière systématique par le Gestionnaire de Réseau de D
 
 ### Capacité Journalière d'Acheminement (CJA)
 La Capacité Journalière d'Acheminement (CJA) est la quantité maximale d’énergie que le distributeur s'engage à acheminer chaque jour en un point de livraison.
-Elle se compose d’une souscription annuelle à laquelle peut s’ajouter une souscription mensuelle supplémentaire et/ou une souscription journalière supplémentaire. Ce type de donnée est applicable seulement aux compteurs JJ et pour les clients de tarif T4 ou TP (Tarif de Proximité).  
+Elle se compose d’une souscription annuelle à laquelle peut s’ajouter une souscription mensuelle supplémentaire et/ou une souscription journalière supplémentaire. Ce type de donnée est applicable seulement aux compteurs JJ et pour les clients de tarif T4 ou TP (Tarif de Proximité).
+
 Son unité est le $[\text{kWh}]$.
 
 
 ### Consommation Annuelle de Référence (CAR)
 La Consommation Annuelle de Référence (CAR) est la quantité de gaz estimée consommée sur une année, dans des conditions climatiques moyennes.
-La CAR d’une année N s’appliquent du 1er avril de l’année N au 31 mars de l’année N+1. Elle est mise à jour de manière systématique par le Gestionnaire de Réseau de Distribution (GRD).  
+La CAR d’une année N s’appliquent du 1er avril de l’année N au 31 mars de l’année N+1. Elle est mise à jour de manière systématique par le Gestionnaire de Réseau de Distribution (GRD).
+
 Son unité est le $[\text{kWh}]$.
 
 
@@ -93,8 +97,10 @@ On distingue deux types de gaz en fonction de leur composition :
 
 
 ### Energie consommée
-La facturation du client est liée à sa consommation d'énergie en $[\text{kWh}]$.  
-L'unité est directement proportionnelle à celle du système international (le Joule) : $1 \text{ kWh} = 3.6\text{ MJ} = 3.6 \cdot 10^6 \text{ J}$  
+La facturation du client est liée à sa consommation d'énergie en $[\text{kWh}]$.
+
+L'unité est directement proportionnelle à celle du système international (le Joule) : $1 \text{ kWh} = 3.6\text{ MJ} = 3.6 \cdot 10^6 \text{ J}$
+
 L'énergie consommé peut être calculé comme suit :
 
 $\text{E} = \text{V} \times \text{PCS} \times \text{PTA}$.
@@ -107,8 +113,10 @@ Les grandeurs sont :
 
 
 ### Pouvoir Calorifique Supérieur du Gaz (PCS)
-Il s'agit de la « quantité d'énergie dégagée par la combustion complète d'une unité de combustible (1 mètre cube). La vapeur d'eau étant supposée condensée et la chaleur récupérée ». C'est le dégagement maximal théorique de la chaleur lors de la combustion en tenant compte de la chaleur de condensation de la vapeur d'eau produite lors de la combustion.  
-Le pouvoir calorifique d'un combustible est la quantité de chaleur exprimée en $[\text{kWh}/\text{m}^3]$, dégagée par la combustion complète de 1 mètre cube normal de gaz sec dans l'air à une pression absolue constante et égale à 1,01325 bar, le gaz et l'air étant à une température initiale de zéro degré Celsius, tous les produits de combustion étant ramenés à la température de zéro degré Celsius (0 °C et sous une pression de 1 013 mbar).  
+Il s'agit de la « quantité d'énergie dégagée par la combustion complète d'une unité de combustible (1 mètre cube). La vapeur d'eau étant supposée condensée et la chaleur récupérée ». C'est le dégagement maximal théorique de la chaleur lors de la combustion en tenant compte de la chaleur de condensation de la vapeur d'eau produite lors de la combustion.
+
+Le pouvoir calorifique d'un combustible est la quantité de chaleur exprimée en $[\text{kWh}/\text{m}^3]$, dégagée par la combustion complète de 1 mètre cube normal de gaz sec dans l'air à une pression absolue constante et égale à 1,01325 bar, le gaz et l'air étant à une température initiale de zéro degré Celsius, tous les produits de combustion étant ramenés à la température de zéro degré Celsius (0 °C et sous une pression de 1 013 mbar).
+
 Ce coefficient s'appuie sur les propriétés intrasèques de la composition chimique du gaz acheminé jusqu'au client.
 Dans certains rares cas, les variations de ce coefficient peuvent atteindre 10 %. Nous comprenons alors qu'il est essentiel que les caractéristiques chimiques du gaz soient pris en compte au moment de la facturation du client.
 
