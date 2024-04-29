@@ -97,7 +97,7 @@ La facturation du client est liée à sa consommation d'énergie en $[\text{kWh}
 L'unité est directement proportionnelle à celle du système international (le Joule) : $1 \text{ kWh} = 3.6\text{ MJ} = 3.6 \cdot 10^6 \text{ J}$  
 L'énergie consommé peut être calculé comme suit :
 
-\text{E} = \text{V} \times \text{PCS} \times \text{PTA}$.
+$\text{E} = \text{V} \times \text{PCS} \times \text{PTA}$.
 
 Les grandeurs sont :
 - **E** : L'énergie consommée en $[\text{kWh}]$
