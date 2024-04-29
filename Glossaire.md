@@ -109,7 +109,7 @@ Les grandeurs sont :
 - **E** : L'énergie consommée en $[\text{kWh}]$
 - **V** : Le volume brut consommé en $[\text{m}^3]$
 - **PCS** : Le Pouvoir Calorifique Supérieur du Gaz en $[\text{kWh}/\text{m}^3]$
-- **PTA** : Le coefficient Pression, Température, Altitude en $[\text{kWh}/\text{m}^3]$
+- **PTA** : Le coefficient Pression Température Altitude, sans unité
 
 
 ### Pouvoir Calorifique Supérieur du Gaz (PCS)
@@ -125,7 +125,7 @@ Dans certains rares cas, les variations de ce coefficient peuvent atteindre 10 %
 Coefficient décrivant les conditions de température, pression et altitude au moment du relevé.
 A la différence du PCS, ce coefficient permet de modéliser thermodynamiquement les conditions extérieures à la fourniture du gaz.
 Ce coefficient n'est pas une propriété intrasèque du gaz, il est lié à la localisation du compteur.
-Il permet de convertir un volume brut en volume normé (converti), c’est à dire le volume occupé par la même quantité de gaz à 0 °C et à une pression de 1 bar.
+Il permet de convertir un volume brut en volume normé (converti), c’est à dire le volume occupé par la même quantité de gaz à 0 °C et à une pression de 1 bar. Le coefficient est sans unité.
 
 
 ### Coefficient de conversion
