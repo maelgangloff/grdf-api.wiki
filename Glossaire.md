@@ -4,7 +4,7 @@ La source de ces définitions est principalement le site internet officiel du ge
 
 
 ### Compteur Gazpar
-Gazpar est le nom donné au compteur communiquant (télérelevé) de GRDF. Son déploiement débute en 2015.
+*Gazpar* est le nom donné au compteur communiquant (télérelevé) de GRDF. Son déploiement débute en 2015.
 
 
 ### PCE
@@ -25,20 +25,20 @@ Il existe plusieurs fréquences de relève pour les compteurs :
 
 
 ### Le profil type de consommation
-Le Profil Type (est attribué par le Distributeur) caractérise la répartition de la CAR d’un PCE tout au long de l’année.
+Le Profil Type (est attribué par le Distributeur) caractérise la répartition de la [CAR](#consommation-annuelle-de-référence-car) d’un PCE tout au long de l’année.
 Il est notamment utilisé entre deux relevés pour estimer les quantités journalières d'un PCE.
 Ce dernier est déterminé automatiquement par le système d’informations de GRDF à partir de la CAR saisie par le fournisseur (puis chaque année à partir de la CAR recalculée par GRDF).
 Dix profils types permettent de définir les usages de consommations du gaz naturel :
 - **P000** : Client PCE forfait cuisine
-- **P011** : Client Gazpar 1M ou à relevé semestriel avec une CAR inférieure à 6000 kWh/an (6M)
-- **P012** : Client Gazpar 1M ou à relevé semestriel avec une CAR supérieure ou égale à 6000 kWh/an (6M)
-- **P013** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne inférieure ou égale à 39%
-- **P014** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 39% et 50%
-- **P015** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 50% et 58%
-- **P016** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 58% et 69%
-- **P017** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 69% et 75%
-- **P018** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 75% et 81%
-- **P019** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne strictement supérieure à 81%
+- **P011** : Client Gazpar 1M ou 6M avec une CAR inférieure à 6000 kWh/an
+- **P012** : Client Gazpar 1M ou 6M avec une CAR supérieure ou égale à 6000 kWh/an
+- **P013** : Client MM ou JJ avec une part hiver corrigée moyenne inférieure ou égale à 39%
+- **P014** : Client MM ou JJ avec une part hiver corrigée moyenne entre 39% et 50%
+- **P015** : Client MM ou JJ avec une part hiver corrigée moyenne entre 50% et 58%
+- **P016** : Client MM ou JJ avec une part hiver corrigée moyenne entre 58% et 69%
+- **P017** : Client MM ou JJ avec une part hiver corrigée moyenne entre 69% et 75%
+- **P018** : Client MM ou JJ avec une part hiver corrigée moyenne entre 75% et 81%
+- **P019** : Client MM ou JJ avec une part hiver corrigée moyenne strictement supérieure à 81%
 
 Le Profil Type d’une année N s’appliquent du 1er avril de l’année N au 31 mars de l’année N+1.
 Il est mis à jour de manière systématique par le Gestionnaire de Réseau de Distribution (GRD), une fois par an à date fixe, sauf en cas d'évènement spécifique :
@@ -121,7 +121,7 @@ Il permet de convertir un volume brut en volume normé (converti), c’est à di
 
 
 ### Coefficient de conversion
-Ce coefficient est le produit du PTA et du PCS, calculé suivant la valeur moyenne sur la période de consommation. Son unité est le $[\text{kWh}/\text{m}^3]$.
+Ce coefficient est le produit du [PTA](#coefficient-pression-température-altitude-pta) et du [PCS](#pouvoir-calorifique-supérieur-du-gaz-pcs), calculé suivant la valeur moyenne sur la période de consommation. Son unité est le $[\text{kWh}/\text{m}^3]$.
 
 $\text{C} = \text{PTA} \times \text{PCS}$
 
