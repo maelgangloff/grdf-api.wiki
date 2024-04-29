@@ -126,12 +126,12 @@ Ce coefficient est le produit du PTA et du PCS, calculé suivant la valeur moyen
 $\text{C} = \text{PTA} \times \text{PCS}$
 
 
-## Fournisseur de gaz
+## Le Fournisseur de gaz
 Le fournisseur de gaz est l'entreprise avec laquelle le client a signé un contrat de fourniture.
 C'est le fournisseur qui facture l'énergie consommé.
 
 
-## Distributeur de gaz
+## Le Distributeur de gaz
 Le distributeur de gaz, réalise l'acheminement du gaz, le raccordement entre le réseau de distribution et le compteur de la maison ou du bâtiment, la gestion des compteur de gaz, l'entretien et la sécurité du réseau.
 En France, la majorité du réseau est distribuée par la société GRDF (Gaz Réseau Distribution France).
 
