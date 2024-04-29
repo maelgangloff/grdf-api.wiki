@@ -30,15 +30,15 @@ Il est notamment utilisé entre deux relevés pour estimer les quantités journa
 Ce dernier est déterminé automatiquement par le système d’informations de GRDF à partir de la CAR saisie par le fournisseur (puis chaque année à partir de la CAR recalculée par GRDF).
 Dix profils types permettent de définir les usages de consommations du gaz naturel :
 - **P000** : Client PCE forfait cuisine
-- **P011** : Client Gazpar (compteur 1M) ou à relevé semestriel avec une CAR inférieure à 6000 kWh/an (compteur 6M)
-- **P012** : Client Gazpar (compteur 1M) ou à relevé semestriel avec une CAR supérieure ou égale à 6000 kWh/an (compteur 6M)
-- **P013** : Client à relevé mensuel (compteur MM) ou journalier (compteur JJ) avec une part hiver corrigée moyenne inférieure ou égale à 39%
-- **P014** : Client à relevé mensuel (compteur MM) ou journalier (compteur JJ) avec une part hiver corrigée moyenne entre 39% et 50%
-- **P015** : Client à relevé mensuel (compteur MM) ou journalier (compteur JJ) avec une part hiver corrigée moyenne entre 50% et 58%
-- **P016** : Client à relevé mensuel (compteur MM) ou journalier (compteur JJ) avec une part hiver corrigée moyenne entre 58% et 69%
-- **P017** : Client à relevé mensuel (compteur MM) ou journalier (compteur JJ) avec une part hiver corrigée moyenne entre 69% et 75%
-- **P018** : Client à relevé mensuel (compteur MM) ou journalier (compteur JJ) avec une part hiver corrigée moyenne entre 75% et 81%
-- **P019** : Client à relevé mensuel (compteur MM) ou journalier (compteur JJ) avec une part hiver corrigée moyenne strictement supérieure à 81%
+- **P011** : Client Gazpar 1M ou à relevé semestriel avec une CAR inférieure à 6000 kWh/an (6M)
+- **P012** : Client Gazpar 1M ou à relevé semestriel avec une CAR supérieure ou égale à 6000 kWh/an (6M)
+- **P013** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne inférieure ou égale à 39%
+- **P014** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 39% et 50%
+- **P015** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 50% et 58%
+- **P016** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 58% et 69%
+- **P017** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 69% et 75%
+- **P018** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne entre 75% et 81%
+- **P019** : Client à relevé mensuel MM ou journalier JJ avec une part hiver corrigée moyenne strictement supérieure à 81%
 
 Le Profil Type d’une année N s’appliquent du 1er avril de l’année N au 31 mars de l’année N+1.
 Il est mis à jour de manière systématique par le Gestionnaire de Réseau de Distribution (GRD), une fois par an à date fixe, sauf en cas d'évènement spécifique :
@@ -49,15 +49,15 @@ Il est mis à jour de manière systématique par le Gestionnaire de Réseau de D
 
 
 ### Capacité Journalière d'Acheminement (CJA)
-* Quantité maximale d’énergie que le distributeur s'engage à acheminer chaque jour en un point de livraison.
-* Elle se compose d’une souscription annuelle à laquelle peut s’ajouter une souscription mensuelle supplémentaire et/ou une souscription journalière supplémentaire. Ce type de donnée est applicable seulement aux compteurs JJ et pour les clients de tarif T4 ou TP (Tarif de Proximité).  
-Son unité est le kWh.
+La Capacité Journalière d'Acheminement (CJA) est la quantité maximale d’énergie que le distributeur s'engage à acheminer chaque jour en un point de livraison.
+Elle se compose d’une souscription annuelle à laquelle peut s’ajouter une souscription mensuelle supplémentaire et/ou une souscription journalière supplémentaire. Ce type de donnée est applicable seulement aux compteurs JJ et pour les clients de tarif T4 ou TP (Tarif de Proximité).  
+Son unité est le $[\text{kWh}]$.
 
 
 ### Consommation Annuelle de Référence (CAR)
-* Quantité de gaz estimée consommée sur une année, dans des conditions climatiques moyennes.
-* La CAR d’une année N s’appliquent du 1er avril de l’année N au 31 mars de l’année N+1. Elle est mise à jour de manière systématique par le Gestionnaire de Réseau de Distribution (GRD).  
-Son unité est le kWh.
+La Consommation Annuelle de Référence (CAR) est la quantité de gaz estimée consommée sur une année, dans des conditions climatiques moyennes.
+La CAR d’une année N s’appliquent du 1er avril de l’année N au 31 mars de l’année N+1. Elle est mise à jour de manière systématique par le Gestionnaire de Réseau de Distribution (GRD).  
+Son unité est le $[\text{kWh}]$.
 
 
 ### Tarif d'acheminement
@@ -95,7 +95,10 @@ On distingue deux types de gaz en fonction de leur composition :
 ### Energie consommée
 La facturation du client est liée à sa consommation d'énergie en $[\text{kWh}]$.  
 L'unité est directement proportionnelle à celle du système international (le Joule) : $1 \text{ kWh} = 3.6\text{ MJ} = 3.6 \cdot 10^6 \text{ J}$  
-L'énergie consommé peut être calculé comme suit : $\text{E} = \text{V} \times \text{PCS} \times \text{PTA}$.
+L'énergie consommé peut être calculé comme suit :
+
+\text{E} = \text{V} \times \text{PCS} \times \text{PTA}$.
+
 Les grandeurs sont :
 - **E** : L'énergie consommée en $[\text{kWh}]$
 - **V** : Le volume brut consommé en $[\text{m}^3]$
@@ -119,6 +122,7 @@ Il permet de convertir un volume brut en volume normé (converti), c’est à di
 
 ### Coefficient de conversion
 Ce coefficient est le produit du PTA et du PCS, calculé suivant la valeur moyenne sur la période de consommation. Son unité est le $[\text{kWh}/\text{m}^3]$.
+
 $\text{C} = \text{PTA} \times \text{PCS}$
 
 
