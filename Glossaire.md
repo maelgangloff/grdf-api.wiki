@@ -1,24 +1,22 @@
-## Définitions
 La source de ces définitions est principalement le site internet officiel du gestionnaire de réseau GRDF.
 
+## Le compteur
 
-### Le compteur
 
-
-#### Compteur Gazpar
+### Compteur Gazpar
 Gazpar est le nom donné au compteur communiquant (télérelevé) de GRDF. Son déploiement débute en 2015.
 
 
-#### PCE
+### PCE
 Le Point de Comptage et d'Estimation (PCE) est un numéro unique qui permet d'identifier un lieu de livraison de gaz naturel.
 Le numéro PCE n'est pas attribué par le fournisseur d'énergie.
 
-#### Numéro de série
+### Numéro de série
 Le numéro de série du compteur est unique et identifie l'équipement matériel rattaché au PCE.
 La nomenclature de ce numéro est de la forme `1234A123456789` ou `GI 123456`.
 
 
-#### Fréquence de relève
+### Fréquence de relève
 Il existe plusieurs fréquences de relève pour les compteurs :
 - **6M** : Relevé semestriel par un technicien GRDF
 - **1M** : Relevé mensuel
@@ -26,7 +24,7 @@ Il existe plusieurs fréquences de relève pour les compteurs :
 - **JJ** : Relevé journalier des plus gros clients « haut de portefeuille »
 
 
-#### Le profil type de consommation
+### Le profil type de consommation
 Le Profil Type (est attribué par le Distributeur) caractérise la répartition de la CAR d’un PCE tout au long de l’année.
 Il est notamment utilisé entre deux relevés pour estimer les quantités journalières d'un PCE.
 Ce dernier est déterminé automatiquement par le système d’informations de GRDF à partir de la CAR saisie par le fournisseur (puis chaque année à partir de la CAR recalculée par GRDF).
@@ -50,19 +48,19 @@ Il est mis à jour de manière systématique par le Gestionnaire de Réseau de D
 - Corrections d’une erreur manifeste (CAR et/ou profil aberrant)
 
 
-#### Capacité Journalière d'Acheminement (CJA)
+### Capacité Journalière d'Acheminement (CJA)
 * Quantité maximale d’énergie que le distributeur s'engage à acheminer chaque jour en un point de livraison.
 * Elle se compose d’une souscription annuelle à laquelle peut s’ajouter une souscription mensuelle supplémentaire et/ou une souscription journalière supplémentaire. Ce type de donnée est applicable seulement aux compteurs JJ et pour les clients de tarif T4 ou TP (Tarif de Proximité).  
 Son unité est le kWh.
 
 
-#### Consommation Annuelle de Référence (CAR)
+### Consommation Annuelle de Référence (CAR)
 * Quantité de gaz estimée consommée sur une année, dans des conditions climatiques moyennes.
 * La CAR d’une année N s’appliquent du 1er avril de l’année N au 31 mars de l’année N+1. Elle est mise à jour de manière systématique par le Gestionnaire de Réseau de Distribution (GRD).  
 Son unité est le kWh.
 
 
-#### Tarif d'acheminement
+### Tarif d'acheminement
 Ce Tarif d'acheminement gaz du titulaire est choisi par le fournisseur en fonction d'une estimation du volume de gaz consommé.
 Il représente le tarif d’utilisation du réseau public de distribution du gaz naturel.
 
@@ -75,26 +73,26 @@ Les tarifs d’acheminement comprennent plusieurs options tarifaires pour les pa
 - **TB** : Tarif Biométhane, il s'agit d'une option tarifaire concernant les producteurs de biométhane
 
 
-#### Point d'Interface Transport Distribution (PITD)
+### Point d'Interface Transport Distribution (PITD)
 Les Point d'interface transport distribution correspond à un point de maillage entre les réseaux de transport et de distribution du gaz naturel.
 La quantité d'énergie est répartie entre chacun des fournisseurs de gaz naturel au niveau de ces PITD.
 
-[La liste des PITD](https://concertation.cre.fr) est mise à disposition par la Comission de Régulation de l'Énergie (CRE).
+La [liste des PITD](https://concertation.cre.fr) est mise à disposition par la Comission de Régulation de l'Énergie (CRE).
 
 A chaque commune correspond un seul et unique PITD, sauf pour Calais, Villereau et Wattrelos, en raison de la présence de deux gaz différents, et de Saint-Maximin et Vouneuil sous Biard, en raison de la configuration particulière du réseau.
 
-### Le gaz
+## Le gaz
 Le terme *gaz* désigne le fluide acheminé jusqu'au client via le réseau de distribution.
 
 
-#### Nature du gaz
+### Nature du gaz
 En France, tous les foyers ne sont pas alimentés par le même gaz. La composition du gaz peut varier en fonction de son origine.
 On distingue deux types de gaz en fonction de leur composition :
 * **Gaz de type H** : Il s'agit d'un gaz à Haut pouvoir calorifique qui provient de Mer du Nord, de Russie et d’Algérie. Il représente environ 90% de la consommation nationale.
 * **Gaz de type B** : Il s'agit d'un gaz à Bas pouvoir calorifique qui provient principalement de la région de Groningue dans le Nord des Pays-Bas. Il contient un plus fort taux d’azote. Il alimente le Nord de la France et représente environ 10% de la consommation française de gaz (CRE, Consultation publique n°2018-011).
 
 
-#### Energie consommée
+### Energie consommée
 La facturation du client est liée à sa consommation d'énergie en $[\text{kWh}]$.  
 L'unité est directement proportionnelle à celle du système international (le Joule) : $1 \text{ kWh} = 3.6\text{ MJ} = 3.6 \cdot 10^6 \text{ J}$  
 L'énergie consommé peut être calculé comme suit : $\text{E} = \text{V} \times \text{PCS} \times \text{PTA}$.
@@ -105,34 +103,34 @@ Les grandeurs sont :
 - **PTA** : Le coefficient Pression, Température, Altitude en $[\text{kWh}/\text{m}^3]$
 
 
-#### Pouvoir Calorifique Supérieur du Gaz (PCS)
+### Pouvoir Calorifique Supérieur du Gaz (PCS)
 Il s'agit de la « quantité d'énergie dégagée par la combustion complète d'une unité de combustible (1 mètre cube). La vapeur d'eau étant supposée condensée et la chaleur récupérée ». C'est le dégagement maximal théorique de la chaleur lors de la combustion en tenant compte de la chaleur de condensation de la vapeur d'eau produite lors de la combustion.  
 Le pouvoir calorifique d'un combustible est la quantité de chaleur exprimée en $[\text{kWh}/\text{m}^3]$, dégagée par la combustion complète de 1 mètre cube normal de gaz sec dans l'air à une pression absolue constante et égale à 1,01325 bar, le gaz et l'air étant à une température initiale de zéro degré Celsius, tous les produits de combustion étant ramenés à la température de zéro degré Celsius (0 °C et sous une pression de 1 013 mbar).  
 Ce coefficient s'appuie sur les propriétés intrasèques de la composition chimique du gaz acheminé jusqu'au client.
 Dans certains rares cas, les variations de ce coefficient peuvent atteindre 10 %. Nous comprenons alors qu'il est essentiel que les caractéristiques chimiques du gaz soient pris en compte au moment de la facturation du client.
 
 
-#### Coefficient Pression Température Altitude (PTA)
+### Coefficient Pression Température Altitude (PTA)
 Coefficient décrivant les conditions de température, pression et altitude au moment du relevé.
 A la différence du PCS, ce coefficient permet de modéliser thermodynamiquement les conditions extérieures à la fourniture du gaz.
 Ce coefficient n'est pas une propriété intrasèque du gaz, il est lié à la localisation du compteur.
 Il permet de convertir un volume brut en volume normé (converti), c’est à dire le volume occupé par la même quantité de gaz à 0 °C et à une pression de 1 bar.
 
 
-#### Coefficient de conversion
+### Coefficient de conversion
 Ce coefficient est le produit du PTA et du PCS, calculé suivant la valeur moyenne sur la période de consommation. Son unité est le $[\text{kWh}/\text{m}^3]$.
 $\text{C} = \text{PTA} \times \text{PCS}$
 
 
-### Fournisseur de gaz
+## Fournisseur de gaz
 Le fournisseur de gaz est l'entreprise avec laquelle le client a signé un contrat de fourniture.
 C'est le fournisseur qui facture l'énergie consommé.
 
 
-### Distributeur de gaz
+## Distributeur de gaz
 Le distributeur de gaz, réalise l'acheminement du gaz, le raccordement entre le réseau de distribution et le compteur de la maison ou du bâtiment, la gestion des compteur de gaz, l'entretien et la sécurité du réseau.
 En France, la majorité du réseau est distribuée par la société GRDF (Gaz Réseau Distribution France).
 
 
-### Le client
+## Le client
 Le client est le titulaire d'un contrat de fourniture de gaz.
