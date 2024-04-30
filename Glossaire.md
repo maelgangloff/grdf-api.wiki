@@ -16,6 +16,8 @@ Le numéro PCE n'est pas attribué par le fournisseur d'énergie.
 Le numéro de série du compteur est unique et identifie l'équipement matériel rattaché au PCE.
 La nomenclature de ce numéro est de la forme `1234A123456789` ou `GI 123456`.
 
+### Numéro de matricule
+Pour faciliter l'identification *in situ* du compteur sur son lieu de livraison, un numéro de matricule est apposé sur une bague d'identification fixée au compteur.
 
 ### Fréquence de relève
 Il existe plusieurs fréquences de relève pour les compteurs :
