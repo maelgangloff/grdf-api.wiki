@@ -99,11 +99,15 @@ On distingue deux types de gaz en fonction de leur composition :
 ### Energie consommée
 La facturation du client est liée à sa consommation d'énergie en $[\text{kWh}]$.
 
-L'unité est directement proportionnelle à celle du système international (le Joule) : $1 \text{ kWh} = 3.6\text{ MJ} = 3.6 \cdot 10^6 \text{ J}$
-
+L'unité est directement proportionnelle à celle du système international (le Joule) :
+```math
+1 \text{ kWh} = 3.6\text{ MJ} = 3.6 \cdot 10^6 \text{ J}
+```
 L'énergie consommé peut être calculé comme suit :
 
-$\text{E} = \text{V} \times \text{PCS} \times \text{PTA}$.
+```math
+\text{E} = \text{V} \times \text{PCS} \times \text{PTA}
+```
 
 Les grandeurs sont :
 - **E** : L'énergie consommée en $[\text{kWh}]$
@@ -147,7 +151,9 @@ Connaissant la pression absolue et la température du lieu de fourniture de gaz 
 ### Coefficient de conversion
 Ce coefficient est le produit du [PTA](#coefficient-pression-température-altitude-pta) et du [PCS](#pouvoir-calorifique-supérieur-du-gaz-pcs), calculé suivant la valeur moyenne sur la période de consommation. Son unité est le $[\text{kWh}/\text{m}^3]$.
 
-$\text{C} = \text{PTA} \times \text{PCS}$
+```math
+\text{C} = \text{PTA} \times \text{PCS}
+```
 
 Le site internet de GRDF permet de [trouver le coefficient de conversion](https://www.grdf.fr/particuliers/logement-gaz/premiers-pas/coefficient-conversion-commune) d'une commune.
 
