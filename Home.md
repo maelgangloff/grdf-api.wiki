@@ -12,7 +12,6 @@ La librairie permet de récupérer un certain nombre d'informations techniques s
 
 ## Disclaimer
 > [!WARNING]
-> ## Disclaimer
 > - Il est clairement mentionné que cette librairie n'est pas officiellement éditée par GRDF.
 > - Ce module n'est pas une contrefaçon car il n'existe pas de module similaire édité officiellement.
 > - Les utilisateurs ne peuvent accéder qu'à leurs propres données. Ils sont soumis au même processus d'authentification que celui implémenté dans l'espace client GRDF et imposé par le serveur API.
