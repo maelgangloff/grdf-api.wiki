@@ -1,4 +1,5 @@
-La source de ces définitions est principalement le site internet officiel du gestionnaire de réseau GRDF.
+> [!NOTE]
+> La source principale de ces définitions est le site internet officiel du gestionnaire de réseau GRDF.
 
 ## Le compteur
 
