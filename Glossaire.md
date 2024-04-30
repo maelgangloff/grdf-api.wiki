@@ -125,7 +125,24 @@ Dans certains rares cas, les variations de ce coefficient peuvent atteindre 10 %
 Coefficient décrivant les conditions de température, pression et altitude au moment du relevé.
 A la différence du PCS, ce coefficient permet de modéliser thermodynamiquement les conditions extérieures à la fourniture du gaz.
 Ce coefficient n'est pas une propriété intrasèque du gaz, il est lié à la localisation du compteur.
-Il permet de convertir un volume brut en volume normé (converti), c’est à dire le volume occupé par la même quantité de gaz à 0 °C et à une pression de 1 bar. Le coefficient est sans unité.
+Il permet de convertir un volume brut en volume normé (converti), c’est à dire le volume occupé par la même quantité de gaz à 0 °C et à une pression de 1 bar. Le coefficient est sans unité. Pour calculer ce coefficient, il est possible d'utiliser la [Loi des gaz parfaits](https://fr.wikipedia.org/wiki/Loi_des_gaz_parfaits). La démonstration est donnée ci-dessous :
+
+On cherche une expression de $\text{PTA}=\frac{V_0}{V}$ permettant d'exprimer le volume hypothétique de gaz s'il était à $T_0=0 °C = 273.15 \text{ K}$ et $P_0 = 1 \text{ atm} = 1.01325 \cdot 10^5 \text{ Pa}$.
+```math
+\displaylines{
+PV = n RT \Leftrightarrow n = \frac{PV}{RT}
+\\
+n=n_0
+\Leftrightarrow \frac{PV}{RT} = \frac{P_0 V_0}{R T_0}
+\Leftrightarrow V_0 = V \frac{P}{T} \frac{T_0}{P_0}
+}
+```
+On définit alors :
+```math
+\text{PTA} := \frac{P}{T} \frac{T_0}{P_0}
+```
+Connaissant la pression absolue et la température du lieu de fourniture de gaz il est alors possible de normaliser le volume à une quantité de matière distribuée au point de livraison.
+
 
 
 ### Coefficient de conversion
