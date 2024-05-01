@@ -18,6 +18,8 @@ La nomenclature de ce numéro est de la forme `1234A123456789` ou `GI 123456`.
 
 ### Numéro de matricule
 Pour faciliter l'identification *in situ* du compteur sur son lieu de livraison, un numéro de matricule est apposé sur une bague d'identification fixée au compteur.
+En cas d'incident de gaz, le numéro de matricule peut s'avérer utile pour repérer efficacement le compteur de gaz associé au logement.
+
 
 ### Fréquence de relève
 Il existe plusieurs fréquences de relève pour les compteurs :
