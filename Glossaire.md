@@ -155,9 +155,8 @@ Connaissant la pression absolue et la température du lieu de fourniture de gaz 
 Ce coefficient est le produit du [PTA](#coefficient-pression-température-altitude-pta) et du [PCS](#pouvoir-calorifique-supérieur-du-gaz-pcs), calculé suivant la valeur moyenne sur la période de consommation. Son unité est le $[\text{kWh}/\text{m}^3]$.
 
 ```math
-\text{C} = \text{PTA} \times \text{PCS}
+\text{C} := \text{PTA} \times \text{PCS}
 ```
-
 Le site internet de GRDF permet de [trouver le coefficient de conversion](https://www.grdf.fr/particuliers/logement-gaz/premiers-pas/coefficient-conversion-commune) d'une commune.
 
 
