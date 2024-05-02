@@ -1,4 +1,8 @@
-Bienvenue sur le wiki de la librairie Node.js grdf-api !
+<p align="center">
+  <img src="https://github.com/maelgangloff/grdf-api/assets/51171251/9eef82da-9965-47d3-8202-9bcc7c74f79b" width="640" height="320" />
+</p>
+
+Bienvenue sur le wiki de la librairie Node.js [grdf-api](https://www.npmjs.com/package/grdf-api) !
 
 ## Présentation
 Support non-officiel de l'API GRDF.
